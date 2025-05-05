@@ -36,19 +36,22 @@ Here’s an example:
 Let’s create a simple dictionary in Python, then pass it to R for visualization.
 
     ### 🐍 Python Code
-    ``` python
+    ```` python
+    ```{python, python.reticulate = TRUE}
     data = {}
 
     for i in range(10):
         data [i] = i*i
     ```
+    ````
 
     ### 📊 R Code
     ``` r
     # Load the reticulate package to interface with Python
     library(reticulate)
 
-    # Retrieve the 'data' dictionary from Python and convert it to a data frame
+    # Retrieve the 'data' dictionary from Python and convert it to 
+    # a data frame
     vector <- as.data.frame(py$data)
 
     # Transpose the data frame so values are in a single row
@@ -65,10 +68,8 @@ Let’s create a simple dictionary in Python, then pass it to R for visualizatio
     )
 
     ```
-
+    ![Python in RStudio](/python-in-rstudio-1.png)
 ---
-
-{/* ![](2020-05-13-python_files/figure-gfm/unnamed-chunk-3-1.png) */}
 
 ## 💡 Final Thoughts
 What makes this so useful is that you can mix R and Python in the same workflow, making it easier to solve problems using the best tools from both worlds.
