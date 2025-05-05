@@ -1,8 +1,8 @@
-type Project = {
+export type Project = {
   name: string
   description: string
   link: string
-  video: string
+  video?: string
   id: string
 }
 
@@ -29,13 +29,19 @@ type SocialLink = {
 
 export const PROJECTS: Project[] = [
   {
-    name: 'Motion Primitives Pro',
+    name: 'Simulation of Markov Chain Monte Carlo Methods through OpenMP and MPI',
     description:
-      'Advanced components and templates to craft beautiful websites.',
-    link: 'https://pro.motion-primitives.com/',
-    video:
-      'https://res.cloudinary.com/read-cv/video/upload/t_v_b/v1/1/profileItems/W2azTw5BVbMXfj7F53G92hMVIn32/newProfileItem/d898be8a-7037-4c71-af0c-8997239b050d.mp4?_a=DATAdtAAZAA0',
+      'For fun and to learn about parallel programming. Markov Chains are sequential by nature, but I wanted to see how they could be parallelized. I used OpenMP and MPI to parallelize the simulation of a Markov Chain Monte Carlo method.',
+    link: '/Markov-Chain-Monte-Carlo.pdf',
     id: 'project1',
+  },
+
+  {
+    name: 'Single-Cell RNA-Seq for Pancreatic Cancer Detection and Therapy',
+    description:
+      'Single-cell transcriptomics lets us look at gene activity in individual cells, which is super useful for understanding how pancreatic cancer starts and grows. It helps spot the disease earlier and can point to more personalized, effective treatment options based on the tumor’s unique makeup.',
+    link: '/Leveraging-Single-Cell-Transcriptome.pdf',
+    id: 'project2',
   },
 ]
 
@@ -52,10 +58,16 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    title: 'Exploring the Intersection of Design, AI, and Design Engineering',
-    description: 'How AI is changing the way we design',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
+    title: 'Python in RStudio',
+    description: 'Using Python in RStudio gives you the best of both worlds. Some packages are just better in R, others in Python—and with RStudio, you can use both in the same workflow. It makes data analysis, visualization, and machine learning more flexible and efficient.',
+    link: '/blog/python-in-rstudio',
     uid: 'blog-1',
+  },
+  {
+    title: 'Single-Cell RNA-Seq for Pancreatic Cancer Detection and Therapy',
+    description: 'Single-cell transcriptomics lets us look at gene activity in individual cells, which is super useful for understanding how pancreatic cancer starts and grows. It helps spot the disease earlier and can point to more personalized, effective treatment options based on the tumor’s unique makeup.',
+    link: '/Leveraging-Single-Cell-Transcriptome.pdf',
+    uid: 'blog-2',
   },
 ]
 
