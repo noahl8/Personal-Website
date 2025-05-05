@@ -63,12 +63,6 @@ export const BLOG_POSTS: BlogPost[] = [
     link: '/blog/python-in-rstudio',
     uid: 'blog-1',
   },
-  {
-    title: 'Single-Cell RNA-Seq for Pancreatic Cancer Detection and Therapy',
-    description: 'Single-cell transcriptomics lets us look at gene activity in individual cells, which is super useful for understanding how pancreatic cancer starts and grows. It helps spot the disease earlier and can point to more personalized, effective treatment options based on the tumor’s unique makeup.',
-    link: '/Leveraging-Single-Cell-Transcriptome.pdf',
-    uid: 'blog-2',
-  },
 ]
 
 export const SOCIAL_LINKS: SocialLink[] = [
