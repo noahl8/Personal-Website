@@ -137,8 +137,7 @@ export default function Personal() {
       >
         <div className="flex-1">
           <p className="text-zinc-600 dark:text-zinc-400">
-            Focused on creating intuitive and performant web experiences.
-            Bridging the gap between design and development.
+          Hello, my name is Noah Lindley! Welcome to my website. I am a software developer based in the United States. I am passionate about creating beautiful and functional software that solves real-world problems. I have experience working with a variety of technologies, including React, Node.js, C Sharp and Python. I am always looking for new opportunities to learn and grow as a developer. In my free time, I enjoy golf, video games and spending time with my family. If you would like to learn more about me or my work, please feel free to reach out. I would love to connect with you!
           </p>
         </div>
       </motion.section>

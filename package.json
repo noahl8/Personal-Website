@@ -1,6 +1,12 @@
 {
-  "name": "nim",
-  "version": "0.1.0",
+  "name": "Noah's Personal Website",
+  "author": "Noah",
+  "version": "1.0.0",
+  "description": "My personal website built with Next.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noahl8/Personal-Website.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",

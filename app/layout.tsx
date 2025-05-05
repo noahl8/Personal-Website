@@ -12,9 +12,9 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'Nim - Personal website template',
+  title: 'Noah Lindley\'s Personal Website',
   description:
-    'Nim is a free and open-source personal website template built with Next.js 15, React 19 and Motion-Primitives.',
+    'A personal website showcasing my (Noah Lindley) work, projects, and blog posts.',
 }
 
 const geist = Geist({
