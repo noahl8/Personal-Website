@@ -43,6 +43,14 @@ export const PROJECTS: Project[] = [
     link: '/Leveraging-Single-Cell-Transcriptome.pdf',
     id: 'project2',
   },
+
+  {
+    name: 'Disease Propagation Modeling',
+    description:
+      'Basic simulation written in C++ to show the effect vaccinations and herd immunity has on controlling diseases.',
+    link: '/project/disease-propagation-modeling',
+    id: 'project3',
+  },
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [

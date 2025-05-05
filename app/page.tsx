@@ -2,7 +2,6 @@
 
 import Link from 'next/link'
 import { motion } from 'motion/react'
-import { Spotlight } from '@/components/ui/spotlight'
 import { Magnetic } from '@/components/ui/magnetic'
 import { AnimatedBackground } from '@/components/ui/animated-background'
 import { ProjectCard } from '@/components/ui/ProjectCard'
@@ -69,7 +68,8 @@ function MagneticSocialLink({
   )
 }
 
-export default function Personal() {
+export default function Personal() 
+{
   return (
     <motion.main
       className="space-y-24"
@@ -77,13 +77,22 @@ export default function Personal() {
       initial="hidden"
       animate="visible"
     >
+      <div className="absolute right-4 top-24">
+        <MagneticSocialLink key="Resume" link="/Resume.pdf">
+          Resume
+        </MagneticSocialLink>
+      </div>
       <motion.section
         variants={VARIANTS_SECTION}
         transition={TRANSITION_SECTION}
       >
         <div className="flex-1">
           <p className="text-zinc-600 dark:text-zinc-400">
-          Hello, my name is Noah Lindley! Welcome to my website. I am a software developer based in the United States. I am passionate about creating beautiful and functional software that solves real-world problems. I have experience working with a variety of technologies, including React, Node.js, C Sharp and Python. I am always looking for new opportunities to learn and grow as a developer. In my free time, I enjoy golf, video games and spending time with my family. If you would like to learn more about me or my work, please feel free to reach out. I would love to connect with you!
+            Hello, my name is Noah Lindley! Welcome to my website. I am a software developer currently based in Madison, Wisconsin. 
+            
+            I am passionate about creating beautiful and functional software that solves real-world problems. I have experience working with a variety of technologies, including React, Node.js, C Sharp and Python. 
+            
+            I am always looking for new opportunities to learn and grow as a developer. In my free time, I enjoy golf, video games and spending time with my family. If you would like to learn more about me or my work, please feel free to reach out. I would love to connect with you!
           </p>
         </div>
       </motion.section>
@@ -92,19 +101,8 @@ export default function Personal() {
         variants={VARIANTS_SECTION}
         transition={TRANSITION_SECTION}
       >
-        <h3 className="mb-5 text-lg font-medium">Selected Projects</h3>
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {PROJECTS.map((project) => (
-            <ProjectCard project={project} key={project.id} />
-          ))}
-        </div>
-      </motion.section>
-
-      <motion.section
-        variants={VARIANTS_SECTION}
-        transition={TRANSITION_SECTION}
-      >
         <h3 className="mb-5 text-lg font-medium">Work Experience</h3>
+
         <div className="flex flex-col space-y-2">
           {
             WORK_EXPERIENCE.map((job) => (
@@ -118,6 +116,18 @@ export default function Personal() {
               />
             ))
           }
+        </div>
+      </motion.section>
+
+      <motion.section
+        variants={VARIANTS_SECTION}
+        transition={TRANSITION_SECTION}
+      >
+        <h3 className="mb-5 text-lg font-medium">Selected Projects</h3>
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+          {PROJECTS.map((project) => (
+            <ProjectCard project={project} key={project.id} />
+          ))}
         </div>
       </motion.section>
 
