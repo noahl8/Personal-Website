@@ -43,21 +43,21 @@ type WorkExperience = {
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
   {
-    company: 'Epic Systems',
-    title: 'Software Developer',
-    start: 'March 2022',
-    end: 'September 2024',
-    link: 'https://www.epic.com/',
-    id: 'work1',
-  },
-  {
     company: 'Epic Games (via UEFN Creator Program)',
     title: 'Independent UEFN Game Developer',
     start: 'October 2024',
     end: 'Present',
     link: 'https://www.fortnite.com/uefn',
+    id: 'work1',
+  },  
+  {
+    company: 'Epic Systems',
+    title: 'Software Developer',
+    start: 'March 2022',
+    end: 'September 2024',
+    link: 'https://www.epic.com/',
     id: 'work2',
-  }  
+  },
 ]
 
 type BlogPost = {
