@@ -6,27 +6,6 @@ export type Project = {
   id: string
 }
 
-type WorkExperience = {
-  company: string
-  title: string
-  start: string
-  end: string
-  link: string
-  id: string
-}
-
-type BlogPost = {
-  title: string
-  description: string
-  link: string
-  uid: string
-}
-
-type SocialLink = {
-  label: string
-  link: string
-}
-
 export const PROJECTS: Project[] = [
   {
     name: 'Simulation of Markov Chain Monte Carlo Methods through OpenMP and MPI',
@@ -53,6 +32,15 @@ export const PROJECTS: Project[] = [
   },
 ]
 
+type WorkExperience = {
+  company: string
+  title: string
+  start: string
+  end: string
+  link: string
+  id: string
+}
+
 export const WORK_EXPERIENCE: WorkExperience[] = [
   {
     company: 'Epic Systems',
@@ -62,7 +50,22 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     link: 'https://www.epic.com/',
     id: 'work1',
   },
+  {
+    company: 'Epic Games (via UEFN Creator Program)',
+    title: 'Independent UEFN Game Developer',
+    start: 'October 2024',
+    end: 'Present',
+    link: 'https://www.fortnite.com/uefn',
+    id: 'work2',
+  }  
 ]
+
+type BlogPost = {
+  title: string
+  description: string
+  link: string
+  uid: string
+}
 
 export const BLOG_POSTS: BlogPost[] = [
   {
@@ -73,22 +76,19 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ]
 
+type SocialLink = {
+  label: string
+  link: string
+}
+
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: 'Github',
     link: 'https://github.com/noahl8',
   },
   {
-    label: 'Twitter',
-    link: 'https://x.com/Noah_Lindley',
-  },
-  {
     label: 'LinkedIn',
     link: 'https://www.linkedin.com/in/noahwlindley/',
-  },
-  {
-    label: 'Instagram',
-    link: 'https://www.instagram.com/noah_lindley',
   },
 ]
 
