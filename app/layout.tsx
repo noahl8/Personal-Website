@@ -14,8 +14,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: 'Noah Lindley\'s Personal Website',
-  description:
-    'A personal website showcasing my (Noah Lindley) work, projects, and blog posts.',
+  description: 'A personal website showcasing my (Noah Lindley) work, projects, and blog posts.',
 }
 
 const geist = Geist({
