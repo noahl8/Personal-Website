@@ -3,9 +3,35 @@ type Project = {
   name: string
   description: string
   link: string
-  video: string
+  video?: string
   id: string
 }
+
+export const PROJECTS: Project[] = [
+  {
+    name: 'Simulation of Markov Chain Monte Carlo Methods through OpenMP and MPI',
+    description:
+      'For fun and to learn about parallel programming. Markov Chains are sequential by nature, but I wanted to see how they could be parallelized. I used OpenMP and MPI to parallelize the simulation of a Markov Chain Monte Carlo method.',
+    link: '/Markov-Chain-Monte-Carlo.pdf',
+    id: 'project1',
+  },
+
+  {
+    name: 'Single-Cell RNA-Seq for Pancreatic Cancer Detection and Therapy',
+    description:
+      'Single-cell transcriptomics lets us look at gene activity in individual cells, which is super useful for understanding how pancreatic cancer starts and grows. It helps spot the disease earlier and can point to more personalized, effective treatment options based on the tumor’s unique makeup.',
+    link: '/Leveraging-Single-Cell-Transcriptome.pdf',
+    id: 'project2',
+  },
+
+  {
+    name: 'Disease Propagation Modeling',
+    description:
+      'Basic simulation written in C++ to show the effect vaccinations and herd immunity has on controlling diseases.',
+    link: '/project/disease-propagation-modeling',
+    id: 'project3',
+  },
+]
 
 type WorkExperience = {
   company: string
@@ -16,6 +42,25 @@ type WorkExperience = {
   id: string
 }
 
+export const WORK_EXPERIENCE: WorkExperience[] = [
+  {
+    company: 'Epic Games (via UEFN Creator Program)',
+    title: 'Independent UEFN Game Developer',
+    start: 'October 2024',
+    end: 'Present',
+    link: 'https://www.fortnite.com/uefn',
+    id: 'work1',
+  },  
+  {
+    company: 'Epic Systems',
+    title: 'Software Developer',
+    start: 'March 2022',
+    end: 'September 2024',
+    link: 'https://www.epic.com/',
+    id: 'work2',
+  },
+]
+
 type BlogPost = {
   title: string
   description: string
@@ -23,65 +68,19 @@ type BlogPost = {
   uid: string
 }
 
+export const BLOG_POSTS: BlogPost[] = [
+  {
+    title: 'Python in RStudio',
+    description: 'Using Python in RStudio gives you the best of both worlds. Some packages are just better in R, others in Python—and with RStudio, you can use both in the same workflow. It makes data analysis, visualization, and machine learning more flexible and efficient.',
+    link: '/blog/python-in-rstudio',
+    uid: 'blog-1',
+  },
+]
+
 type SocialLink = {
   label: string
   link: string
 }
-
-
-export const PROJECTS: Project[] = [
-  {
-    name: 'Motion Primitives Pro',
-    description:
-      'Advanced components and templates to craft beautiful websites.',
-    link: 'https://pro.motion-primitives.com/',
-    video:
-      'https://res.cloudinary.com/read-cv/video/upload/t_v_b/v1/1/profileItems/W2azTw5BVbMXfj7F53G92hMVIn32/newProfileItem/d898be8a-7037-4c71-af0c-8997239b050d.mp4?_a=DATAdtAAZAA0',
-    id: 'project1',
-  },
-  {
-    name: 'Motion Primitives',
-    description: 'UI kit to make beautiful, animated interfaces.',
-    link: 'https://motion-primitives.com/',
-    video:
-      'https://res.cloudinary.com/read-cv/video/upload/t_v_b/v1/1/profileItems/W2azTw5BVbMXfj7F53G92hMVIn32/XSfIvT7BUWbPRXhrbLed/ee6871c9-8400-49d2-8be9-e32675eabf7e.mp4?_a=DATAdtAAZAA0',
-    id: 'project2',
-  },
-]
-
-export const WORK_EXPERIENCE: WorkExperience[] = [
-  {
-    company: 'Epic Systems',
-    title: 'Software Developer',
-    start: 'March 2022',
-    end: 'September 2024',
-    link: 'https://www.epic.com/',
-    id: 'work1',
-  },
-]
-
-export const BLOG_POSTS: BlogPost[] = [
-  {
-    title: 'Exploring the Intersection of Design, AI, and Design Engineering',
-    description: 'How AI is changing the way we design',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
-    uid: 'blog-1',
-  },
-  {
-    title: 'Why I left my job to start my own company',
-    description:
-      'A deep dive into my decision to leave my job and start my own company',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
-    uid: 'blog-2',
-  },
-  {
-    title: 'What I learned from my first year of freelancing',
-    description:
-      'A look back at my first year of freelancing and what I learned',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
-    uid: 'blog-3',
-  },
-]
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
@@ -89,16 +88,8 @@ export const SOCIAL_LINKS: SocialLink[] = [
     link: 'https://github.com/noahl8',
   },
   {
-    label: 'Twitter',
-    link: 'https://x.com/Noah_Lindley',
-  },
-  {
     label: 'LinkedIn',
     link: 'https://www.linkedin.com/in/noahwlindley/',
-  },
-  {
-    label: 'Instagram',
-    link: 'https://www.instagram.com/noah_lindley',
   },
 ]
 
