@@ -1,3 +1,4 @@
+
 type Project = {
   name: string
   description: string
@@ -26,6 +27,7 @@ type SocialLink = {
   label: string
   link: string
 }
+
 
 export const PROJECTS: Project[] = [
   {
