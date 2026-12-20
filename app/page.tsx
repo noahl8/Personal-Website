@@ -64,10 +64,13 @@ function Bio() {
         </h2>
 
         <p>
-          I approach life with both a strategic and tactical mindset.
-          I enjoy understanding not only how things work, but why they
-          work, what motivates people, and how individual decisions
-          influence the bigger picture.
+          I approach life with a strategic mindset. I enjoy understanding
+          not only how things work, but why they work, what motivates people, 
+          and how individual decisions influence the bigger picture. 
+          That said, I recognize the limitations of this mindset. People 
+          aren't always logical, life isn't always predictable, and
+          in those cases I'm perfectly happy to wing it, and figure things
+          out as I go.
         </p>
 
         <p>
