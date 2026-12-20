@@ -43,13 +43,21 @@ type WorkExperience = {
 }
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
+    {
+    company: 'Sewell Automotive Companies',
+    title: 'Sales Associate',
+    start: 'March 2026',
+    end: 'Present',
+    link: 'https://www.sewell.com',
+    id: 'work1',
+  },  
   {
     company: 'Epic Games (via UEFN Creator Program)',
     title: 'Independent UEFN Game Developer',
     start: 'October 2024',
-    end: 'Present',
+    end: 'March 2026',
     link: 'https://www.fortnite.com/uefn',
-    id: 'work1',
+    id: 'work2',
   },  
   {
     company: 'Epic Systems',
@@ -57,7 +65,7 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
     start: 'March 2022',
     end: 'September 2024',
     link: 'https://www.epic.com/',
-    id: 'work2',
+    id: 'work3',
   },
 ]
 
